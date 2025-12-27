@@ -1,6 +1,6 @@
 [submodule "backend"]
 	path = backend
-	url = https://github.com/RutvikChandla/hanwa-ai-backend.git
+	url = git@github.com:Riya-0309/AI-Assistant-backend.git
 [submodule "frontend"]
 	path = frontend
-	url = https://github.com/RutvikChandla/hanwa-ai-frontend.git
+	url = git@github.com:Riya-0309/AI-Assistant-frontend.git
